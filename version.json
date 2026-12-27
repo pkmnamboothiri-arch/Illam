@@ -1,0 +1,19 @@
+{
+  "buildId": "20261227_120650",
+  "dbBuildId": "20261227_120650",
+  "buildDate": "27-12-2026 12:06 PM",
+  "households": 11,
+  "members": 60,
+  "banner": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "style": "info",
+    "link_url": "",
+    "link_label": "",
+    "expires_at": "",
+    "show_once": true,
+    "version": "",
+    "updated_at": ""
+  }
+}
