@@ -1,19 +1,19 @@
 {
-  "buildId": "20261227_131119",
+  "buildId": "20261227_142221",
   "dbBuildId": "20261227_130159",
-  "buildDate": "27-12-2026 01:11 PM",
+  "buildDate": "27-12-2026 02:22 PM",
   "households": 11,
   "members": 60,
   "banner": {
     "enabled": true,
     "title": "Upasabha Meeting",
-    "message": "We have planned to conduct a general body meeting.",
+    "message": "We have planned to conduct a general body meeting at Paravoor",
     "style": "event",
     "link_url": "",
-    "link_label": "",
+    "link_label": "https://maps.app.goo.gl/6CFXywyrUuX6r2Eo8",
     "expires_at": "2026-12-27",
-    "show_once": true,
-    "version": "20261227_131118_92",
-    "updated_at": "27-12-2026 01:11 PM"
+    "show_once": false,
+    "version": "20261227_142221_04",
+    "updated_at": "27-12-2026 02:22 PM"
   }
 }
